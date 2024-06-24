@@ -2,8 +2,8 @@
 > |----|------------|------------------|
 
 ## Requirements
-- "Global" Document: User writes his document in the global <Document/> component
-- The framework should have some default components like <H1>...</H1>
+- "Global" Document: User writes his document in the global `<Document/>` component
+- The framework should have some default components like `<H1>...</H1>`
 - These default components use HTML which is defined by the theme
 - The interface for these default components cannot be changed (user cannot provide custom props)
 - The framework should provide some default themes
